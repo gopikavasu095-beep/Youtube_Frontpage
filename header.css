@@ -1,0 +1,219 @@
+ .search {
+        display:block;
+      }
+.header {
+  height:55px;
+  display:flex;
+  flex-direction: row;
+  justify-content:space-between;
+  position:fixed;
+  top:0px;
+  left:0px;
+  right:0px;
+  z-index:100;
+  background-color:white;
+  border-bottom-width: 1px;
+  border-bottom-style:solid;
+  border-bottom-color:rgb(189, 188, 188);
+  
+}
+.left-section {
+  width:150px;
+  display:flex;
+  align-items:center;
+  
+}
+.icon-search {
+  height:25px;
+  
+}
+.search {
+  flex:1;
+  height:39px;
+  font-size:16px;
+  border:1px solid rgb(193,191,191);
+  border-radius:2px;
+  width:0;
+  box-shadow:inset 1px 2px 3px rgba(0,0,0,0.05);
+}
+.search::placeholder {
+  font-size:16px;
+  padding-left:10px;
+}
+.search-button {
+  height:40px;
+  width:66px;
+  background-color:rgba(240,240,240);
+  border-width:1px;
+  border-style:solid;
+  border-color:rgba(193,191,191);
+  margin-left:-1;
+  background-color:white;
+  margin-right:8px;
+ 
+}
+.search-button,
+.voice-button,
+.upload,
+.youtubeapp,
+.notificationn {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+
+.channal-1 .tool {
+  background-color:white;
+  width:200px;
+  box-shadow: 5px 5px 5px rgba(0,0,0,0.05);
+  padding:12px 12px;
+  border-radius:6px;
+  position:absolute;
+  top:55px;
+  z-index:300;
+  opacity:0;
+  pointer-events:none;
+  display:grid;
+  align-items: center;
+  transition:opacity 0.15s;
+  top:300px;
+  height:40px;
+
+}
+.tool {
+  height:40px;
+  width:50px;
+}
+
+.toolpicture {
+  width:50px;
+  height:50px;
+  border-radius:25px;
+  display:inline-block;
+  
+}
+.toolname {
+  font-size:14px;
+  font-style:bold;
+  display:fixed;
+  top:-40px;
+  left:10px;
+  margin-top:-59px;
+  padding-left:60px;
+  color:black;
+  width:200px;
+}
+.toolstatus {
+  color:gray;
+  font-size:13px;
+  display:fixed;
+  top:-30px;
+  left:10px;
+  margin-top:-30px;
+  padding-left:60px;
+  margin-bottom:10px;
+}
+
+.search-button .tooltip,
+.voice-button .tooltip,
+.upload .tooltip,
+.youtubeapp .tooltip,
+.notificationn .tooltip {
+  position:absolute;
+  background-color:gray;
+  color:white;
+  padding-top:4px;
+  padding-bottom:4px;
+  padding-left:8px;
+  padding-right:8px;
+
+  border-radius:2px;
+  font-size:12px;
+  bottom:-30px;
+  opacity:0;
+  transition:opacity 0.15s;
+  pointer-events: none;
+  white-space:nowrap;
+}
+.search-button:hover .tooltip,
+.voice-button:hover .tooltip,
+.upload:hover .tooltip,
+.youtubeapp:hover .tooltip,
+.notificationn:hover .tooltip {
+  opacity:1;
+}
+.channal-1:hover .tool {
+  opacity:1;
+} 
+.middle-section {
+  flex:1;
+  margin-left:70px;
+  margin-right:35px;
+  max-width:500px;
+  display:flex;
+  align-items:center;
+}
+.right-section {
+  width:200px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-left:20px;
+}
+.icon-upload {
+  height:24px;
+}
+.icon-youtubeapp {
+  height:24px;
+}
+.icon-notification {
+  height:24px;
+}
+.notificationn {
+  position:relative;
+}
+.count {
+  position:absolute;
+  top:-2px;
+  right:-5px;
+  background-color:rgb(197, 3, 3);
+  color:white;
+  font-size:11px;
+  padding-left:5px;
+  padding-right:5px;
+  padding-top:2px;
+  padding-bottom:2px;
+  border-radius:10px;
+}
+.userid {
+  height:32px;
+  border-radius:16px;
+}
+.hamburger-menu {
+  height:20px;
+  margin-left:24px;
+  margin-right:24px;
+}
+.youtube-logo {
+  height:20px;
+}
+.search-button {
+  height:40px;
+  width:60px;
+}
+.voice-button {
+  height:40px;
+  width:40px;
+  border-radius:20px;
+  border:none;
+   background-color:white;
+
+
+}
+.icon-voice {
+  height:25px;
+  
+  
+}
